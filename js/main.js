@@ -1,6 +1,6 @@
 const mainText = "Halo, saya Ivandi Lukito Saputro";
 const jobs = [
-  "Frond-End Development",
+  "Front-End Development",
   "Responsive Design",
   "Database Administrator"
 ];

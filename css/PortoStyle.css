@@ -161,3 +161,31 @@ body {
       border-bottom: 2px solid #ffb300;
       transition: border-bottom 0.2s;
     }
+    .project-img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: center;
+  }
+  /* Tampilan tombol panah carousel */
+.project-card .carousel-control-prev,
+.project-card .carousel-control-next {
+    width: 12%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Tombol muncul ketika gambar diarahkan kursor */
+.project-card .carousel:hover .carousel-control-prev,
+.project-card .carousel:hover .carousel-control-next {
+    opacity: 1;
+}
+
+/* Warna background tombol panah */
+.project-card .carousel-control-prev-icon,
+.project-card .carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 50%;
+    padding: 15px;
+    background-size: 60%;
+}
