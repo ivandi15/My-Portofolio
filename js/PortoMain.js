@@ -1,5 +1,27 @@
  document.addEventListener("DOMContentLoaded", () => {
     const toggler = document.getElementById("custom-toggler");
+    const themeToggle = document.getElementById("theme-toggle");
+
+    if (themeToggle) {
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      const isDarkMode = savedTheme === "dark";
+      const themeIcon = themeToggle.querySelector("i");
+      const themeLabel = themeToggle.querySelector("span");
+
+      document.body.classList.toggle("dark-mode", isDarkMode);
+      themeToggle.setAttribute("aria-pressed", String(isDarkMode));
+      themeIcon.className = `fa-solid ${isDarkMode ? "fa-sun" : "fa-moon"} me-1`;
+      themeLabel.textContent = isDarkMode ? "Mode Terang" : "Mode Gelap";
+
+      themeToggle.addEventListener("click", () => {
+        const enableDarkMode = !document.body.classList.contains("dark-mode");
+        document.body.classList.toggle("dark-mode", enableDarkMode);
+        localStorage.setItem("portfolio-theme", enableDarkMode ? "dark" : "light");
+        themeToggle.setAttribute("aria-pressed", String(enableDarkMode));
+        themeIcon.className = `fa-solid ${enableDarkMode ? "fa-sun" : "fa-moon"} me-1`;
+        themeLabel.textContent = enableDarkMode ? "Mode Terang" : "Mode Gelap";
+      });
+    }
 
     toggler.addEventListener("click", () => {
       toggler.classList.add("animate");
