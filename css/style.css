@@ -18,14 +18,17 @@ body {
       padding-top: 60px;
     }
     .profile-img {
-      width: 300px;        
-      height: 370px;       
-      object-fit: cover;
-      border-radius: 50%;  /* Membuat bentuk oval */
-      border: 5px solid #dc3545;
-      margin-bottom: 1rem;
-      margin-top: 2rem;
-    }
+    width: 300px;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid transparent;
+    background: 
+        linear-gradient(white, white) padding-box,
+        linear-gradient(135deg, #6366f1, #a21caf, #ec4899) border-box;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+}
     .btn-custom {
       border-radius: 10px;
       min-width: 120px;

@@ -1,8 +1,10 @@
 const mainText = "Halo, saya Ivandi Lukito Saputro";
 const jobs = [
-  "Front-End Development",
+  "Front-End Web Developer",
   "Responsive Design",
-  "Database Administrator"
+  "Database Administrator",
+  "Data Analyst",
+  "Data Scientist"
 ];
 
 let i = 0;

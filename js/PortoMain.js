@@ -50,7 +50,7 @@
   });
   
   // Animasi ketikan bergantian di section About Me
-  const words = ["Front-end Development", "Responsive Design", "Database Administrator"];
+  const words = ["Front-end Web Developer", "Responsive Design", "Database Administrator", "Data Analyst", "Data Scientist"];
     let i = 0;
     let j = 0;
     let currentWord = '';
